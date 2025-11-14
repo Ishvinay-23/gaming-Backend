@@ -1,8 +1,7 @@
 // src/config/websocket.js
 import { Server } from 'socket.io';
-import LiveRaceUpdate from '../models/LiveRaceUpdate.js';
-import Race from '../models/Race.js';
-import NFTRacer from '../models/NFTRacer.js';
+import LiveRaceUpdate from '../models/LiveRaceUpdate.model.js';
+import Race from '../models/Race.model.js';
 import { getRaceLeaderboard } from '../controllers/LiveRace.controller.js';
 
 let io;
