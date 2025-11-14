@@ -6,7 +6,7 @@ import logger from "../utils/logger.js";
 // Helper: validate required fields for creation
 const requiredCreateFields = [
   "race_id",
-  "seller_wallet",
+   
   "starting_price",
   "min_increment",
   "start_time",
